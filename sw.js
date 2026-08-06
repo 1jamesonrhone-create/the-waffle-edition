@@ -1,4 +1,4 @@
-const WORKER_URL = "YOUR WORKER URL HERE";
+const WORKER_URL = "https://wild-morning-6359.1jamesonrhone.workers.dev/";
     self.addEventListener("fetch", event => {
         const url = new URL(event.request.url);
         if (
